@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { determineRuns, runWeights, RUN_VALUES, wicketProbability, MAX_WICKET_P, MIN_WICKET_P } from './models/Ball';
 import type { Player } from './models/Player';
 import { parsePlayersCsv } from './models/Player';
+import { battingSummary, bowlingSummary } from './reports';
 import { createRng, simulateGame } from './simulation';
 
 const players = parsePlayersCsv(readFileSync(resolve(__dirname, '../player_data.csv'), 'utf8'));
@@ -68,5 +69,35 @@ describe('approach and skill gap', () => {
   it('clamps the wicket chance at extreme ratings', () => {
     expect(wicketProbability(player(100, 0), player(0, 0), 'BALANCED')).toBe(MIN_WICKET_P);
     expect(wicketProbability(player(0, 0), player(0, 100), 'AGGRESSIVE')).toBeLessThanOrEqual(MAX_WICKET_P);
+  });
+});
+
+describe('reports', () => {
+  it('batting and bowling summaries add up to the match totals', () => {
+    for (let seed = 1; seed <= 50; seed++) {
+      const { game, balls } = simulateGame(players, seed);
+      const batting = battingSummary(players, game, balls);
+      const bowling = bowlingSummary(players, balls);
+      for (const t of ['A', 'B'] as const) {
+        const bat = batting.filter((l) => l.teamId === t);
+        const bowl = bowling.filter((l) => l.teamId !== t); // bowlers facing team t
+        const runs = t === 'A' ? game.teamARuns : game.teamBRuns;
+        const wickets = t === 'A' ? game.teamAWickets : game.teamBWickets;
+        const faced = balls.filter((b) => b.innings === t).length;
+        expect(bat.reduce((s, l) => s + l.runs, 0)).toBe(runs);
+        expect(bat.filter((l) => l.dismissed).length).toBe(wickets);
+        expect(bat.reduce((s, l) => s + l.ballsFaced, 0)).toBe(faced);
+        expect(bowl.reduce((s, l) => s + l.runsConceded, 0)).toBe(runs);
+        expect(bowl.reduce((s, l) => s + l.wickets, 0)).toBe(wickets);
+        expect(bowl.reduce((s, l) => s + l.ballsBowled, 0)).toBe(faced);
+      }
+      expect(batting.map((l) => l.playerId)).toEqual(
+        [...batting].sort((x, y) => x.teamId.localeCompare(y.teamId) || x.battingOrder - y.battingOrder).map((l) => l.playerId),
+      );
+      // B's bowlers (innings A) first, then bowling order
+      expect(bowling.map((l) => l.playerId)).toEqual(
+        [...bowling].sort((x, y) => y.teamId.localeCompare(x.teamId) || x.bowlingOrder - y.bowlingOrder).map((l) => l.playerId),
+      );
+    }
   });
 });
