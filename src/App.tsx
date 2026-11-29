@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { parsePlayersCsv, type Player } from './models/Player';
 import type { Approach } from './models/Ball';
-import { battingSummary, bowlingSummary } from './reports';
+import { battingSummary, bowlingSummary, matchReport } from './reports';
 import { simulateGame, type Approaches, type SimulationResult } from './simulation';
 
 type ReportId = 'balls' | 'batting' | 'bowling';
@@ -70,6 +70,17 @@ export default function App() {
     }
   }
 
+  function onDownload() {
+    if (!players || !result) return;
+    const json = JSON.stringify(matchReport(players, result), null, 2);
+    const url = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `match-seed-${result.seed}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
   const names = new Map(players?.map((p) => [p.playerId, p.name]));
   const name = (id: string) => `${names.get(id) ?? id} (${id})`;
 
@@ -129,6 +140,9 @@ export default function App() {
                 {label}
               </button>
             ))}
+            <button onClick={onDownload} style={{ marginLeft: 'auto', cursor: 'pointer' }}>
+              Download JSON
+            </button>
           </div>
 
           {report === 'balls' && (

@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { determineRuns, runWeights, RUN_VALUES, wicketProbability, MAX_WICKET_P, MIN_WICKET_P } from './models/Ball';
 import type { Player } from './models/Player';
 import { parsePlayersCsv } from './models/Player';
-import { battingSummary, bowlingSummary } from './reports';
+import { battingSummary, bowlingSummary, matchReport } from './reports';
 import { createRng, simulateGame } from './simulation';
 
 const players = parsePlayersCsv(readFileSync(resolve(__dirname, '../player_data.csv'), 'utf8'));
@@ -99,5 +99,16 @@ describe('reports', () => {
         [...bowling].sort((x, y) => y.teamId.localeCompare(x.teamId) || x.bowlingOrder - y.bowlingOrder).map((l) => l.playerId),
       );
     }
+  });
+});
+
+describe('matchReport', () => {
+  it('bundles every report and survives a JSON round trip', () => {
+    const result = simulateGame(players, 7, { A: 'AGGRESSIVE', B: 'BALANCED' });
+    const report = matchReport(players, result);
+    expect(report.seed).toBe(7);
+    expect(report.ballByBall).toHaveLength(result.balls.length);
+    expect(report.matchResult.outcome).toEqual(result.game.outcome);
+    expect(JSON.parse(JSON.stringify(report))).toEqual(report);
   });
 });

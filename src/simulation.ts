@@ -17,9 +17,10 @@ export function createRng(seed: number): Rng {
   };
 }
 
-export type SimulationResult = { game: Game; balls: Ball[] };
-
 export type Approaches = { A: Approach; B: Approach };
+
+/** Includes the inputs, so a result can be reproduced from its seed and approaches. */
+export type SimulationResult = { seed: number; approaches: Approaches; game: Game; balls: Ball[] };
 
 export function simulateGame(
   players: Player[],
@@ -42,5 +43,5 @@ export function simulateGame(
     applyBall(game, ball, teams);
   }
 
-  return { game, balls };
+  return { seed, approaches, game, balls };
 }

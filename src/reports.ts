@@ -1,6 +1,7 @@
 import type { Ball } from './models/Ball';
 import type { Game } from './models/Game';
 import type { Player, TeamId } from './models/Player';
+import type { SimulationResult } from './simulation';
 
 export type BattingLine = { playerId: string; teamId: TeamId; battingOrder: number; ballsFaced: number; runs: number; dismissed: boolean };
 export type BowlingLine = { playerId: string; teamId: TeamId; bowlingOrder: number; ballsBowled: number; runsConceded: number; wickets: number };
@@ -55,4 +56,21 @@ export function bowlingSummary(players: Player[], balls: Ball[]): BowlingLine[] 
   return [...byBowler.values()].sort(
     (a, b) => inningsBowled(a) - inningsBowled(b) || a.bowlingOrder - b.bowlingOrder,
   );
+}
+
+/** All reports for one match in a single object (for JSON export). */
+export function matchReport(players: Player[], result: SimulationResult) {
+  const { seed, approaches, game, balls } = result;
+  return {
+    seed,
+    approaches,
+    matchResult: {
+      outcome: game.outcome,
+      teamA: { runs: game.teamARuns, wicketsLost: game.teamAWickets },
+      teamB: { runs: game.teamBRuns, wicketsLost: game.teamBWickets },
+    },
+    ballByBall: balls,
+    battingSummary: battingSummary(players, game, balls),
+    bowlingSummary: bowlingSummary(players, balls),
+  };
 }
