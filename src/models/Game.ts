@@ -17,10 +17,8 @@ export type Game = {
   nextBatterIndex: number; // index into the batting team's batters for the next new batter
   teamARuns: number;
   teamBRuns: number;
-  // TODO(review): per the spec these count wickets TAKEN BY the team while bowling,
-  // i.e. teamAWickets increases during Team B's innings.
-  teamAWickets: number;
-  teamBWickets: number;
+  teamAWickets: number; // wickets lost by Team A
+  teamBWickets: number; // wickets lost by Team B
   outcome: Outcome;
 };
 
@@ -42,11 +40,6 @@ export function createGame(teams: Teams): Game {
   };
 }
 
-/** Wickets lost by the team currently batting. */
-export function battingWicketsLost(game: Game): number {
-  return game.innings === 'A' ? game.teamBWickets : game.teamAWickets;
-}
-
 function swapStrike(game: Game): void {
   [game.strikerId, game.nonStrikerId] = [game.nonStrikerId, game.strikerId];
 }
@@ -59,12 +52,12 @@ export function applyBall(game: Game, ball: Ball, teams: Teams): void {
   if (game.innings === 'A') game.teamARuns += ball.runs;
   else game.teamBRuns += ball.runs;
 
-  // 2. Wicket: bowling team takes it, next batter comes in as striker
+  // 2. Wicket: batting team loses it, next batter comes in as striker
   let allOut = false;
   if (ball.wicket) {
-    if (game.innings === 'A') game.teamBWickets += 1;
-    else game.teamAWickets += 1;
-    allOut = battingWicketsLost(game) >= MAX_WICKETS;
+    if (game.innings === 'A') game.teamAWickets += 1;
+    else game.teamBWickets += 1;
+    allOut = (game.innings === 'A' ? game.teamAWickets : game.teamBWickets) >= MAX_WICKETS;
     if (!allOut) {
       game.strikerId = battingTeam.batters[game.nextBatterIndex].playerId;
       game.nextBatterIndex += 1;

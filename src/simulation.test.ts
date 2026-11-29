@@ -1,7 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { determineRuns, RUN_VALUES } from './models/Ball';
+import { determineRuns, runWeights, RUN_VALUES, wicketProbability, MAX_WICKET_P, MIN_WICKET_P } from './models/Ball';
+import type { Player } from './models/Player';
 import { parsePlayersCsv } from './models/Player';
 import { createRng, simulateGame } from './simulation';
 
@@ -27,17 +28,45 @@ describe('simulateGame', () => {
   });
 });
 
+const player = (battingRating: number, bowlingRating: number): Player => ({
+  teamId: 'A', playerId: 'X', name: 'X', battingOrder: 1, bowlingOrder: 1, battingRating, bowlingRating,
+});
+const share = (w: number[], i: number) => w[i] / w.reduce((a, b) => a + b, 0);
+const DOT = 0, FOUR = 4, SIX = 5; // indexes into RUN_VALUES
+
 describe('determineRuns', () => {
-  it('gives each run value roughly a 1/6 chance', () => {
+  it('matches its weights', () => {
+    const weights = runWeights(player(70, 0), player(0, 70), 'BALANCED');
     const rng = createRng(123);
     const n = 60_000;
-    const counts = new Map<number, number>(RUN_VALUES.map((r) => [r, 0]));
-    for (let i = 0; i < n; i++) {
-      const r = determineRuns(rng);
-      counts.set(r, counts.get(r)! + 1);
-    }
-    for (const r of RUN_VALUES) {
-      expect(Math.abs(counts.get(r)! / n - 1 / 6)).toBeLessThan(0.02);
-    }
+    const counts = RUN_VALUES.map(() => 0);
+    for (let i = 0; i < n; i++) counts[RUN_VALUES.indexOf(determineRuns(rng, weights))]++;
+    RUN_VALUES.forEach((_, i) => expect(Math.abs(counts[i] / n - share(weights, i))).toBeLessThan(0.02));
+  });
+});
+
+describe('approach and skill gap', () => {
+  const bowler = player(0, 70);
+  const strong = player(90, 0);
+  const weak = player(40, 0);
+
+  it('Aggressive takes more risk and hits more boundaries than Balanced', () => {
+    expect(wicketProbability(strong, bowler, 'AGGRESSIVE')).toBeGreaterThan(wicketProbability(strong, bowler, 'BALANCED'));
+    const agg = runWeights(strong, bowler, 'AGGRESSIVE');
+    const bal = runWeights(strong, bowler, 'BALANCED');
+    expect(share(agg, FOUR) + share(agg, SIX)).toBeGreaterThan(share(bal, FOUR) + share(bal, SIX));
+  });
+
+  it('a stronger batter gets out less, has fewer dots and more boundaries', () => {
+    expect(wicketProbability(strong, bowler, 'BALANCED')).toBeLessThan(wicketProbability(weak, bowler, 'BALANCED'));
+    const s = runWeights(strong, bowler, 'BALANCED');
+    const w = runWeights(weak, bowler, 'BALANCED');
+    expect(share(s, DOT)).toBeLessThan(share(w, DOT));
+    expect(share(s, FOUR)).toBeGreaterThan(share(w, FOUR));
+  });
+
+  it('clamps the wicket chance at extreme ratings', () => {
+    expect(wicketProbability(player(100, 0), player(0, 0), 'BALANCED')).toBe(MIN_WICKET_P);
+    expect(wicketProbability(player(0, 0), player(0, 100), 'AGGRESSIVE')).toBeLessThanOrEqual(MAX_WICKET_P);
   });
 });

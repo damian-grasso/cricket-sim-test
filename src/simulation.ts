@@ -1,4 +1,4 @@
-import { bowlBall, type Ball, type Rng } from './models/Ball';
+import { bowlBall, type Approach, type Ball, type Rng } from './models/Ball';
 import { applyBall, createGame, BALLS_PER_OVER, OVERS_PER_INNINGS, type Game } from './models/Game';
 import type { Player } from './models/Player';
 import { bowlerForOver, createTeam } from './models/Team';
@@ -19,16 +19,25 @@ export function createRng(seed: number): Rng {
 
 export type SimulationResult = { game: Game; balls: Ball[] };
 
-export function simulateGame(players: Player[], seed: number): SimulationResult {
+export type Approaches = { A: Approach; B: Approach };
+
+export function simulateGame(
+  players: Player[],
+  seed: number,
+  approaches: Approaches = { A: 'BALANCED', B: 'BALANCED' },
+): SimulationResult {
   const rng = createRng(seed);
-  const teams = { A: createTeam(players, 'A'), B: createTeam(players, 'B') };
+  const teams = { A: createTeam(players, 'A', approaches.A), B: createTeam(players, 'B', approaches.B) };
+  const byId = new Map(players.map((p) => [p.playerId, p]));
   const game = createGame(teams);
   const balls: Ball[] = [];
 
   while (!game.outcome && balls.length < MAX_BALLS) {
+    const battingTeam = teams[game.innings];
     const bowlingTeam = game.innings === 'A' ? teams.B : teams.A;
     const bowler = bowlerForOver(bowlingTeam, game.overNumber);
-    const ball = bowlBall(game.innings, game.overNumber, game.ballNumber, game.strikerId, bowler.playerId, rng);
+    const batter = byId.get(game.strikerId)!;
+    const ball = bowlBall(game.innings, game.overNumber, game.ballNumber, batter, bowler, battingTeam.approach, rng);
     balls.push(ball);
     applyBall(game, ball, teams);
   }

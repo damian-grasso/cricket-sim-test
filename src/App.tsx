@@ -1,10 +1,12 @@
 import { useState } from 'react';
 import { parsePlayersCsv, type Player } from './models/Player';
-import { simulateGame, type SimulationResult } from './simulation';
+import type { Approach } from './models/Ball';
+import { simulateGame, type Approaches, type SimulationResult } from './simulation';
 
 export default function App() {
   const [players, setPlayers] = useState<Player[] | null>(null);
   const [seed, setSeed] = useState(42);
+  const [approaches, setApproaches] = useState<Approaches>({ A: 'BALANCED', B: 'BALANCED' });
   const [result, setResult] = useState<SimulationResult | null>(null);
   const [error, setError] = useState<string | null>(null);
 
@@ -23,7 +25,7 @@ export default function App() {
   function onSimulate() {
     if (!players) return;
     try {
-      setResult(simulateGame(players, seed));
+      setResult(simulateGame(players, seed, approaches));
       setError(null);
     } catch (e) {
       setError((e as Error).message);
@@ -43,6 +45,18 @@ export default function App() {
           Seed{' '}
           <input type="number" value={seed} onChange={(e) => setSeed(Number(e.target.value))} style={{ width: 100 }} />
         </label>
+        {(['A', 'B'] as const).map((t) => (
+          <label key={t}>
+            Team {t}{' '}
+            <select
+              value={approaches[t]}
+              onChange={(e) => setApproaches({ ...approaches, [t]: e.target.value as Approach })}
+            >
+              <option value="BALANCED">Balanced</option>
+              <option value="AGGRESSIVE">Aggressive</option>
+            </select>
+          </label>
+        ))}
         <button onClick={onSimulate} disabled={!players}>
           Simulate
         </button>
@@ -56,8 +70,8 @@ export default function App() {
             {result.game.outcome?.result === 'WIN' ? `WIN — Team ${result.game.outcome.winner}` : result.game.outcome?.result}
           </h2>
           <p>
-            Team A: {result.game.teamARuns}/{result.game.teamBWickets} &nbsp;|&nbsp; Team B: {result.game.teamBRuns}/
-            {result.game.teamAWickets} &nbsp;|&nbsp; {result.balls.length} balls
+            Team A: {result.game.teamARuns}/{result.game.teamAWickets} &nbsp;|&nbsp; Team B: {result.game.teamBRuns}/
+            {result.game.teamBWickets} &nbsp;|&nbsp; {result.balls.length} balls
           </p>
 
           <table style={{ borderCollapse: 'collapse', width: '100%' }}>
