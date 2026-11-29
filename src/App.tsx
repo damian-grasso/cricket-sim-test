@@ -77,7 +77,7 @@ export default function App() {
           <table style={{ borderCollapse: 'collapse', width: '100%' }}>
             <thead>
               <tr>
-                {['Innings', 'Over.Ball', 'Batter', 'Bowler', 'Runs', 'Wicket'].map((h) => (
+                {['Innings', 'Over.Ball', 'Batter', 'Bowler', 'Result'].map((h) => (
                   <th key={h} style={{ textAlign: 'left', borderBottom: '1px solid #999', padding: 4 }}>
                     {h}
                   </th>
@@ -93,8 +93,7 @@ export default function App() {
                   </td>
                   <td style={{ padding: 4 }}>{name(b.batterId)}</td>
                   <td style={{ padding: 4 }}>{name(b.bowlerId)}</td>
-                  <td style={{ padding: 4 }}>{b.runs}</td>
-                  <td style={{ padding: 4 }}>{b.wicket ? 'Y' : 'N'}</td>
+                  <td style={{ padding: 4 }}>{b.wicket ? 'W' : b.runs}</td>
                 </tr>
               ))}
             </tbody>
