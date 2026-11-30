@@ -1,0 +1,2323 @@
+{
+  "seed": 42,
+  "approaches": {
+    "A": "BALANCED",
+    "B": "BALANCED"
+  },
+  "matchResult": {
+    "outcome": {
+      "result": "WIN",
+      "winner": "B"
+    },
+    "teamA": {
+      "runs": 169,
+      "wicketsLost": 8
+    },
+    "teamB": {
+      "runs": 170,
+      "wicketsLost": 4
+    }
+  },
+  "ballByBall": [
+    {
+      "innings": "A",
+      "over": 1,
+      "ballNumber": 1,
+      "batterId": "A01",
+      "bowlerId": "B07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 1,
+      "ballNumber": 2,
+      "batterId": "A02",
+      "bowlerId": "B07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 1,
+      "ballNumber": 3,
+      "batterId": "A01",
+      "bowlerId": "B07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 1,
+      "ballNumber": 4,
+      "batterId": "A02",
+      "bowlerId": "B07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 1,
+      "ballNumber": 5,
+      "batterId": "A01",
+      "bowlerId": "B07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 1,
+      "ballNumber": 6,
+      "batterId": "A02",
+      "bowlerId": "B07",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 2,
+      "ballNumber": 1,
+      "batterId": "A01",
+      "bowlerId": "B08",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 2,
+      "ballNumber": 2,
+      "batterId": "A01",
+      "bowlerId": "B08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 2,
+      "ballNumber": 3,
+      "batterId": "A02",
+      "bowlerId": "B08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 2,
+      "ballNumber": 4,
+      "batterId": "A01",
+      "bowlerId": "B08",
+      "runs": 0,
+      "wicket": true
+    },
+    {
+      "innings": "A",
+      "over": 2,
+      "ballNumber": 5,
+      "batterId": "A03",
+      "bowlerId": "B08",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 2,
+      "ballNumber": 6,
+      "batterId": "A03",
+      "bowlerId": "B08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 3,
+      "ballNumber": 1,
+      "batterId": "A03",
+      "bowlerId": "B09",
+      "runs": 0,
+      "wicket": true
+    },
+    {
+      "innings": "A",
+      "over": 3,
+      "ballNumber": 2,
+      "batterId": "A04",
+      "bowlerId": "B09",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 3,
+      "ballNumber": 3,
+      "batterId": "A04",
+      "bowlerId": "B09",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 3,
+      "ballNumber": 4,
+      "batterId": "A04",
+      "bowlerId": "B09",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 3,
+      "ballNumber": 5,
+      "batterId": "A04",
+      "bowlerId": "B09",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 3,
+      "ballNumber": 6,
+      "batterId": "A04",
+      "bowlerId": "B09",
+      "runs": 3,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 4,
+      "ballNumber": 1,
+      "batterId": "A04",
+      "bowlerId": "B10",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 4,
+      "ballNumber": 2,
+      "batterId": "A02",
+      "bowlerId": "B10",
+      "runs": 0,
+      "wicket": true
+    },
+    {
+      "innings": "A",
+      "over": 4,
+      "ballNumber": 3,
+      "batterId": "A05",
+      "bowlerId": "B10",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 4,
+      "ballNumber": 4,
+      "batterId": "A04",
+      "bowlerId": "B10",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 4,
+      "ballNumber": 5,
+      "batterId": "A04",
+      "bowlerId": "B10",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 4,
+      "ballNumber": 6,
+      "batterId": "A04",
+      "bowlerId": "B10",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 5,
+      "ballNumber": 1,
+      "batterId": "A05",
+      "bowlerId": "B11",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 5,
+      "ballNumber": 2,
+      "batterId": "A04",
+      "bowlerId": "B11",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 5,
+      "ballNumber": 3,
+      "batterId": "A04",
+      "bowlerId": "B11",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 5,
+      "ballNumber": 4,
+      "batterId": "A04",
+      "bowlerId": "B11",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 5,
+      "ballNumber": 5,
+      "batterId": "A04",
+      "bowlerId": "B11",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 5,
+      "ballNumber": 6,
+      "batterId": "A04",
+      "bowlerId": "B11",
+      "runs": 6,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 6,
+      "ballNumber": 1,
+      "batterId": "A05",
+      "bowlerId": "B07",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 6,
+      "ballNumber": 2,
+      "batterId": "A05",
+      "bowlerId": "B07",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 6,
+      "ballNumber": 3,
+      "batterId": "A05",
+      "bowlerId": "B07",
+      "runs": 0,
+      "wicket": true
+    },
+    {
+      "innings": "A",
+      "over": 6,
+      "ballNumber": 4,
+      "batterId": "A06",
+      "bowlerId": "B07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 6,
+      "ballNumber": 5,
+      "batterId": "A04",
+      "bowlerId": "B07",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 6,
+      "ballNumber": 6,
+      "batterId": "A04",
+      "bowlerId": "B07",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 7,
+      "ballNumber": 1,
+      "batterId": "A06",
+      "bowlerId": "B08",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 7,
+      "ballNumber": 2,
+      "batterId": "A06",
+      "bowlerId": "B08",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 7,
+      "ballNumber": 3,
+      "batterId": "A06",
+      "bowlerId": "B08",
+      "runs": 3,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 7,
+      "ballNumber": 4,
+      "batterId": "A04",
+      "bowlerId": "B08",
+      "runs": 6,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 7,
+      "ballNumber": 5,
+      "batterId": "A04",
+      "bowlerId": "B08",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 7,
+      "ballNumber": 6,
+      "batterId": "A04",
+      "bowlerId": "B08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 8,
+      "ballNumber": 1,
+      "batterId": "A04",
+      "bowlerId": "B09",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 8,
+      "ballNumber": 2,
+      "batterId": "A06",
+      "bowlerId": "B09",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 8,
+      "ballNumber": 3,
+      "batterId": "A06",
+      "bowlerId": "B09",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 8,
+      "ballNumber": 4,
+      "batterId": "A04",
+      "bowlerId": "B09",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 8,
+      "ballNumber": 5,
+      "batterId": "A04",
+      "bowlerId": "B09",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 8,
+      "ballNumber": 6,
+      "batterId": "A04",
+      "bowlerId": "B09",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 9,
+      "ballNumber": 1,
+      "batterId": "A04",
+      "bowlerId": "B10",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 9,
+      "ballNumber": 2,
+      "batterId": "A04",
+      "bowlerId": "B10",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 9,
+      "ballNumber": 3,
+      "batterId": "A04",
+      "bowlerId": "B10",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 9,
+      "ballNumber": 4,
+      "batterId": "A04",
+      "bowlerId": "B10",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 9,
+      "ballNumber": 5,
+      "batterId": "A06",
+      "bowlerId": "B10",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 9,
+      "ballNumber": 6,
+      "batterId": "A06",
+      "bowlerId": "B10",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 10,
+      "ballNumber": 1,
+      "batterId": "A04",
+      "bowlerId": "B11",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 10,
+      "ballNumber": 2,
+      "batterId": "A04",
+      "bowlerId": "B11",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 10,
+      "ballNumber": 3,
+      "batterId": "A06",
+      "bowlerId": "B11",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 10,
+      "ballNumber": 4,
+      "batterId": "A04",
+      "bowlerId": "B11",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 10,
+      "ballNumber": 5,
+      "batterId": "A04",
+      "bowlerId": "B11",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 10,
+      "ballNumber": 6,
+      "batterId": "A04",
+      "bowlerId": "B11",
+      "runs": 3,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 11,
+      "ballNumber": 1,
+      "batterId": "A04",
+      "bowlerId": "B07",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 11,
+      "ballNumber": 2,
+      "batterId": "A04",
+      "bowlerId": "B07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 11,
+      "ballNumber": 3,
+      "batterId": "A06",
+      "bowlerId": "B07",
+      "runs": 0,
+      "wicket": true
+    },
+    {
+      "innings": "A",
+      "over": 11,
+      "ballNumber": 4,
+      "batterId": "A07",
+      "bowlerId": "B07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 11,
+      "ballNumber": 5,
+      "batterId": "A04",
+      "bowlerId": "B07",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 11,
+      "ballNumber": 6,
+      "batterId": "A04",
+      "bowlerId": "B07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 12,
+      "ballNumber": 1,
+      "batterId": "A04",
+      "bowlerId": "B08",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 12,
+      "ballNumber": 2,
+      "batterId": "A04",
+      "bowlerId": "B08",
+      "runs": 0,
+      "wicket": true
+    },
+    {
+      "innings": "A",
+      "over": 12,
+      "ballNumber": 3,
+      "batterId": "A08",
+      "bowlerId": "B08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 12,
+      "ballNumber": 4,
+      "batterId": "A07",
+      "bowlerId": "B08",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 12,
+      "ballNumber": 5,
+      "batterId": "A07",
+      "bowlerId": "B08",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 12,
+      "ballNumber": 6,
+      "batterId": "A07",
+      "bowlerId": "B08",
+      "runs": 6,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 13,
+      "ballNumber": 1,
+      "batterId": "A08",
+      "bowlerId": "B09",
+      "runs": 6,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 13,
+      "ballNumber": 2,
+      "batterId": "A08",
+      "bowlerId": "B09",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 13,
+      "ballNumber": 3,
+      "batterId": "A08",
+      "bowlerId": "B09",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 13,
+      "ballNumber": 4,
+      "batterId": "A08",
+      "bowlerId": "B09",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 13,
+      "ballNumber": 5,
+      "batterId": "A07",
+      "bowlerId": "B09",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 13,
+      "ballNumber": 6,
+      "batterId": "A08",
+      "bowlerId": "B09",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 14,
+      "ballNumber": 1,
+      "batterId": "A07",
+      "bowlerId": "B10",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 14,
+      "ballNumber": 2,
+      "batterId": "A07",
+      "bowlerId": "B10",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 14,
+      "ballNumber": 3,
+      "batterId": "A08",
+      "bowlerId": "B10",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 14,
+      "ballNumber": 4,
+      "batterId": "A07",
+      "bowlerId": "B10",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 14,
+      "ballNumber": 5,
+      "batterId": "A07",
+      "bowlerId": "B10",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 14,
+      "ballNumber": 6,
+      "batterId": "A07",
+      "bowlerId": "B10",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 15,
+      "ballNumber": 1,
+      "batterId": "A08",
+      "bowlerId": "B11",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 15,
+      "ballNumber": 2,
+      "batterId": "A07",
+      "bowlerId": "B11",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 15,
+      "ballNumber": 3,
+      "batterId": "A07",
+      "bowlerId": "B11",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 15,
+      "ballNumber": 4,
+      "batterId": "A07",
+      "bowlerId": "B11",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 15,
+      "ballNumber": 5,
+      "batterId": "A07",
+      "bowlerId": "B11",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 15,
+      "ballNumber": 6,
+      "batterId": "A08",
+      "bowlerId": "B11",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 16,
+      "ballNumber": 1,
+      "batterId": "A07",
+      "bowlerId": "B07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 16,
+      "ballNumber": 2,
+      "batterId": "A08",
+      "bowlerId": "B07",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 16,
+      "ballNumber": 3,
+      "batterId": "A08",
+      "bowlerId": "B07",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 16,
+      "ballNumber": 4,
+      "batterId": "A08",
+      "bowlerId": "B07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 16,
+      "ballNumber": 5,
+      "batterId": "A07",
+      "bowlerId": "B07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 16,
+      "ballNumber": 6,
+      "batterId": "A08",
+      "bowlerId": "B07",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 17,
+      "ballNumber": 1,
+      "batterId": "A07",
+      "bowlerId": "B08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 17,
+      "ballNumber": 2,
+      "batterId": "A08",
+      "bowlerId": "B08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 17,
+      "ballNumber": 3,
+      "batterId": "A07",
+      "bowlerId": "B08",
+      "runs": 3,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 17,
+      "ballNumber": 4,
+      "batterId": "A08",
+      "bowlerId": "B08",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 17,
+      "ballNumber": 5,
+      "batterId": "A08",
+      "bowlerId": "B08",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 17,
+      "ballNumber": 6,
+      "batterId": "A08",
+      "bowlerId": "B08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 18,
+      "ballNumber": 1,
+      "batterId": "A08",
+      "bowlerId": "B09",
+      "runs": 6,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 18,
+      "ballNumber": 2,
+      "batterId": "A08",
+      "bowlerId": "B09",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 18,
+      "ballNumber": 3,
+      "batterId": "A07",
+      "bowlerId": "B09",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 18,
+      "ballNumber": 4,
+      "batterId": "A07",
+      "bowlerId": "B09",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 18,
+      "ballNumber": 5,
+      "batterId": "A07",
+      "bowlerId": "B09",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 18,
+      "ballNumber": 6,
+      "batterId": "A07",
+      "bowlerId": "B09",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 19,
+      "ballNumber": 1,
+      "batterId": "A08",
+      "bowlerId": "B10",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 19,
+      "ballNumber": 2,
+      "batterId": "A07",
+      "bowlerId": "B10",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 19,
+      "ballNumber": 3,
+      "batterId": "A07",
+      "bowlerId": "B10",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 19,
+      "ballNumber": 4,
+      "batterId": "A07",
+      "bowlerId": "B10",
+      "runs": 0,
+      "wicket": true
+    },
+    {
+      "innings": "A",
+      "over": 19,
+      "ballNumber": 5,
+      "batterId": "A09",
+      "bowlerId": "B10",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 19,
+      "ballNumber": 6,
+      "batterId": "A08",
+      "bowlerId": "B10",
+      "runs": 6,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 20,
+      "ballNumber": 1,
+      "batterId": "A09",
+      "bowlerId": "B11",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 20,
+      "ballNumber": 2,
+      "batterId": "A08",
+      "bowlerId": "B11",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 20,
+      "ballNumber": 3,
+      "batterId": "A08",
+      "bowlerId": "B11",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 20,
+      "ballNumber": 4,
+      "batterId": "A08",
+      "bowlerId": "B11",
+      "runs": 0,
+      "wicket": true
+    },
+    {
+      "innings": "A",
+      "over": 20,
+      "ballNumber": 5,
+      "batterId": "A10",
+      "bowlerId": "B11",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "A",
+      "over": 20,
+      "ballNumber": 6,
+      "batterId": "A09",
+      "bowlerId": "B11",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 1,
+      "ballNumber": 1,
+      "batterId": "B01",
+      "bowlerId": "A07",
+      "runs": 3,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 1,
+      "ballNumber": 2,
+      "batterId": "B02",
+      "bowlerId": "A07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 1,
+      "ballNumber": 3,
+      "batterId": "B01",
+      "bowlerId": "A07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 1,
+      "ballNumber": 4,
+      "batterId": "B02",
+      "bowlerId": "A07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 1,
+      "ballNumber": 5,
+      "batterId": "B01",
+      "bowlerId": "A07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 1,
+      "ballNumber": 6,
+      "batterId": "B02",
+      "bowlerId": "A07",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 2,
+      "ballNumber": 1,
+      "batterId": "B01",
+      "bowlerId": "A08",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 2,
+      "ballNumber": 2,
+      "batterId": "B01",
+      "bowlerId": "A08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 2,
+      "ballNumber": 3,
+      "batterId": "B02",
+      "bowlerId": "A08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 2,
+      "ballNumber": 4,
+      "batterId": "B01",
+      "bowlerId": "A08",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 2,
+      "ballNumber": 5,
+      "batterId": "B01",
+      "bowlerId": "A08",
+      "runs": 6,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 2,
+      "ballNumber": 6,
+      "batterId": "B01",
+      "bowlerId": "A08",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 3,
+      "ballNumber": 1,
+      "batterId": "B02",
+      "bowlerId": "A09",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 3,
+      "ballNumber": 2,
+      "batterId": "B01",
+      "bowlerId": "A09",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 3,
+      "ballNumber": 3,
+      "batterId": "B01",
+      "bowlerId": "A09",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 3,
+      "ballNumber": 4,
+      "batterId": "B02",
+      "bowlerId": "A09",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 3,
+      "ballNumber": 5,
+      "batterId": "B01",
+      "bowlerId": "A09",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 3,
+      "ballNumber": 6,
+      "batterId": "B01",
+      "bowlerId": "A09",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 4,
+      "ballNumber": 1,
+      "batterId": "B02",
+      "bowlerId": "A10",
+      "runs": 3,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 4,
+      "ballNumber": 2,
+      "batterId": "B01",
+      "bowlerId": "A10",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 4,
+      "ballNumber": 3,
+      "batterId": "B01",
+      "bowlerId": "A10",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 4,
+      "ballNumber": 4,
+      "batterId": "B01",
+      "bowlerId": "A10",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 4,
+      "ballNumber": 5,
+      "batterId": "B01",
+      "bowlerId": "A10",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 4,
+      "ballNumber": 6,
+      "batterId": "B01",
+      "bowlerId": "A10",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 5,
+      "ballNumber": 1,
+      "batterId": "B02",
+      "bowlerId": "A11",
+      "runs": 6,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 5,
+      "ballNumber": 2,
+      "batterId": "B02",
+      "bowlerId": "A11",
+      "runs": 0,
+      "wicket": true
+    },
+    {
+      "innings": "B",
+      "over": 5,
+      "ballNumber": 3,
+      "batterId": "B03",
+      "bowlerId": "A11",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 5,
+      "ballNumber": 4,
+      "batterId": "B01",
+      "bowlerId": "A11",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 5,
+      "ballNumber": 5,
+      "batterId": "B01",
+      "bowlerId": "A11",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 5,
+      "ballNumber": 6,
+      "batterId": "B01",
+      "bowlerId": "A11",
+      "runs": 6,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 6,
+      "ballNumber": 1,
+      "batterId": "B03",
+      "bowlerId": "A07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 6,
+      "ballNumber": 2,
+      "batterId": "B01",
+      "bowlerId": "A07",
+      "runs": 6,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 6,
+      "ballNumber": 3,
+      "batterId": "B01",
+      "bowlerId": "A07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 6,
+      "ballNumber": 4,
+      "batterId": "B03",
+      "bowlerId": "A07",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 6,
+      "ballNumber": 5,
+      "batterId": "B03",
+      "bowlerId": "A07",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 6,
+      "ballNumber": 6,
+      "batterId": "B03",
+      "bowlerId": "A07",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 7,
+      "ballNumber": 1,
+      "batterId": "B01",
+      "bowlerId": "A08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 7,
+      "ballNumber": 2,
+      "batterId": "B03",
+      "bowlerId": "A08",
+      "runs": 6,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 7,
+      "ballNumber": 3,
+      "batterId": "B03",
+      "bowlerId": "A08",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 7,
+      "ballNumber": 4,
+      "batterId": "B03",
+      "bowlerId": "A08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 7,
+      "ballNumber": 5,
+      "batterId": "B01",
+      "bowlerId": "A08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 7,
+      "ballNumber": 6,
+      "batterId": "B03",
+      "bowlerId": "A08",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 8,
+      "ballNumber": 1,
+      "batterId": "B01",
+      "bowlerId": "A09",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 8,
+      "ballNumber": 2,
+      "batterId": "B03",
+      "bowlerId": "A09",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 8,
+      "ballNumber": 3,
+      "batterId": "B01",
+      "bowlerId": "A09",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 8,
+      "ballNumber": 4,
+      "batterId": "B03",
+      "bowlerId": "A09",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 8,
+      "ballNumber": 5,
+      "batterId": "B01",
+      "bowlerId": "A09",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 8,
+      "ballNumber": 6,
+      "batterId": "B01",
+      "bowlerId": "A09",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 9,
+      "ballNumber": 1,
+      "batterId": "B01",
+      "bowlerId": "A10",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 9,
+      "ballNumber": 2,
+      "batterId": "B03",
+      "bowlerId": "A10",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 9,
+      "ballNumber": 3,
+      "batterId": "B03",
+      "bowlerId": "A10",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 9,
+      "ballNumber": 4,
+      "batterId": "B03",
+      "bowlerId": "A10",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 9,
+      "ballNumber": 5,
+      "batterId": "B03",
+      "bowlerId": "A10",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 9,
+      "ballNumber": 6,
+      "batterId": "B01",
+      "bowlerId": "A10",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 10,
+      "ballNumber": 1,
+      "batterId": "B01",
+      "bowlerId": "A11",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 10,
+      "ballNumber": 2,
+      "batterId": "B01",
+      "bowlerId": "A11",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 10,
+      "ballNumber": 3,
+      "batterId": "B03",
+      "bowlerId": "A11",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 10,
+      "ballNumber": 4,
+      "batterId": "B03",
+      "bowlerId": "A11",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 10,
+      "ballNumber": 5,
+      "batterId": "B03",
+      "bowlerId": "A11",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 10,
+      "ballNumber": 6,
+      "batterId": "B03",
+      "bowlerId": "A11",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 11,
+      "ballNumber": 1,
+      "batterId": "B03",
+      "bowlerId": "A07",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 11,
+      "ballNumber": 2,
+      "batterId": "B03",
+      "bowlerId": "A07",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 11,
+      "ballNumber": 3,
+      "batterId": "B03",
+      "bowlerId": "A07",
+      "runs": 0,
+      "wicket": true
+    },
+    {
+      "innings": "B",
+      "over": 11,
+      "ballNumber": 4,
+      "batterId": "B04",
+      "bowlerId": "A07",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 11,
+      "ballNumber": 5,
+      "batterId": "B04",
+      "bowlerId": "A07",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 11,
+      "ballNumber": 6,
+      "batterId": "B04",
+      "bowlerId": "A07",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 12,
+      "ballNumber": 1,
+      "batterId": "B01",
+      "bowlerId": "A08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 12,
+      "ballNumber": 2,
+      "batterId": "B04",
+      "bowlerId": "A08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 12,
+      "ballNumber": 3,
+      "batterId": "B01",
+      "bowlerId": "A08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 12,
+      "ballNumber": 4,
+      "batterId": "B04",
+      "bowlerId": "A08",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 12,
+      "ballNumber": 5,
+      "batterId": "B04",
+      "bowlerId": "A08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 12,
+      "ballNumber": 6,
+      "batterId": "B01",
+      "bowlerId": "A08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 13,
+      "ballNumber": 1,
+      "batterId": "B01",
+      "bowlerId": "A09",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 13,
+      "ballNumber": 2,
+      "batterId": "B01",
+      "bowlerId": "A09",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 13,
+      "ballNumber": 3,
+      "batterId": "B01",
+      "bowlerId": "A09",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 13,
+      "ballNumber": 4,
+      "batterId": "B01",
+      "bowlerId": "A09",
+      "runs": 0,
+      "wicket": true
+    },
+    {
+      "innings": "B",
+      "over": 13,
+      "ballNumber": 5,
+      "batterId": "B05",
+      "bowlerId": "A09",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 13,
+      "ballNumber": 6,
+      "batterId": "B05",
+      "bowlerId": "A09",
+      "runs": 6,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 14,
+      "ballNumber": 1,
+      "batterId": "B04",
+      "bowlerId": "A10",
+      "runs": 4,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 14,
+      "ballNumber": 2,
+      "batterId": "B04",
+      "bowlerId": "A10",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 14,
+      "ballNumber": 3,
+      "batterId": "B05",
+      "bowlerId": "A10",
+      "runs": 0,
+      "wicket": true
+    },
+    {
+      "innings": "B",
+      "over": 14,
+      "ballNumber": 4,
+      "batterId": "B06",
+      "bowlerId": "A10",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 14,
+      "ballNumber": 5,
+      "batterId": "B06",
+      "bowlerId": "A10",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 14,
+      "ballNumber": 6,
+      "batterId": "B06",
+      "bowlerId": "A10",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 15,
+      "ballNumber": 1,
+      "batterId": "B06",
+      "bowlerId": "A11",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 15,
+      "ballNumber": 2,
+      "batterId": "B06",
+      "bowlerId": "A11",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 15,
+      "ballNumber": 3,
+      "batterId": "B04",
+      "bowlerId": "A11",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 15,
+      "ballNumber": 4,
+      "batterId": "B04",
+      "bowlerId": "A11",
+      "runs": 6,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 15,
+      "ballNumber": 5,
+      "batterId": "B04",
+      "bowlerId": "A11",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 15,
+      "ballNumber": 6,
+      "batterId": "B04",
+      "bowlerId": "A11",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 16,
+      "ballNumber": 1,
+      "batterId": "B04",
+      "bowlerId": "A07",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 16,
+      "ballNumber": 2,
+      "batterId": "B04",
+      "bowlerId": "A07",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 16,
+      "ballNumber": 3,
+      "batterId": "B04",
+      "bowlerId": "A07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 16,
+      "ballNumber": 4,
+      "batterId": "B06",
+      "bowlerId": "A07",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 16,
+      "ballNumber": 5,
+      "batterId": "B06",
+      "bowlerId": "A07",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 16,
+      "ballNumber": 6,
+      "batterId": "B04",
+      "bowlerId": "A07",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 17,
+      "ballNumber": 1,
+      "batterId": "B06",
+      "bowlerId": "A08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 17,
+      "ballNumber": 2,
+      "batterId": "B04",
+      "bowlerId": "A08",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 17,
+      "ballNumber": 3,
+      "batterId": "B04",
+      "bowlerId": "A08",
+      "runs": 2,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 17,
+      "ballNumber": 4,
+      "batterId": "B04",
+      "bowlerId": "A08",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 17,
+      "ballNumber": 5,
+      "batterId": "B04",
+      "bowlerId": "A08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 17,
+      "ballNumber": 6,
+      "batterId": "B06",
+      "bowlerId": "A08",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 18,
+      "ballNumber": 1,
+      "batterId": "B06",
+      "bowlerId": "A09",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 18,
+      "ballNumber": 2,
+      "batterId": "B06",
+      "bowlerId": "A09",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 18,
+      "ballNumber": 3,
+      "batterId": "B06",
+      "bowlerId": "A09",
+      "runs": 6,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 18,
+      "ballNumber": 4,
+      "batterId": "B06",
+      "bowlerId": "A09",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 18,
+      "ballNumber": 5,
+      "batterId": "B04",
+      "bowlerId": "A09",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 18,
+      "ballNumber": 6,
+      "batterId": "B06",
+      "bowlerId": "A09",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 19,
+      "ballNumber": 1,
+      "batterId": "B06",
+      "bowlerId": "A10",
+      "runs": 6,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 19,
+      "ballNumber": 2,
+      "batterId": "B06",
+      "bowlerId": "A10",
+      "runs": 0,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 19,
+      "ballNumber": 3,
+      "batterId": "B06",
+      "bowlerId": "A10",
+      "runs": 1,
+      "wicket": false
+    },
+    {
+      "innings": "B",
+      "over": 19,
+      "ballNumber": 4,
+      "batterId": "B04",
+      "bowlerId": "A10",
+      "runs": 1,
+      "wicket": false
+    }
+  ],
+  "battingSummary": [
+    {
+      "playerId": "A01",
+      "teamId": "A",
+      "battingOrder": 1,
+      "ballsFaced": 6,
+      "runs": 4,
+      "dismissed": true
+    },
+    {
+      "playerId": "A02",
+      "teamId": "A",
+      "battingOrder": 2,
+      "ballsFaced": 5,
+      "runs": 7,
+      "dismissed": true
+    },
+    {
+      "playerId": "A03",
+      "teamId": "A",
+      "battingOrder": 3,
+      "ballsFaced": 3,
+      "runs": 5,
+      "dismissed": true
+    },
+    {
+      "playerId": "A04",
+      "teamId": "A",
+      "battingOrder": 4,
+      "ballsFaced": 38,
+      "runs": 70,
+      "dismissed": true
+    },
+    {
+      "playerId": "A05",
+      "teamId": "A",
+      "battingOrder": 5,
+      "ballsFaced": 5,
+      "runs": 6,
+      "dismissed": true
+    },
+    {
+      "playerId": "A06",
+      "teamId": "A",
+      "battingOrder": 6,
+      "ballsFaced": 10,
+      "runs": 8,
+      "dismissed": true
+    },
+    {
+      "playerId": "A07",
+      "teamId": "A",
+      "battingOrder": 7,
+      "ballsFaced": 25,
+      "runs": 28,
+      "dismissed": true
+    },
+    {
+      "playerId": "A08",
+      "teamId": "A",
+      "battingOrder": 8,
+      "ballsFaced": 24,
+      "runs": 37,
+      "dismissed": true
+    },
+    {
+      "playerId": "A09",
+      "teamId": "A",
+      "battingOrder": 9,
+      "ballsFaced": 3,
+      "runs": 3,
+      "dismissed": false
+    },
+    {
+      "playerId": "A10",
+      "teamId": "A",
+      "battingOrder": 10,
+      "ballsFaced": 1,
+      "runs": 1,
+      "dismissed": false
+    },
+    {
+      "playerId": "B01",
+      "teamId": "B",
+      "battingOrder": 1,
+      "ballsFaced": 39,
+      "runs": 65,
+      "dismissed": true
+    },
+    {
+      "playerId": "B02",
+      "teamId": "B",
+      "battingOrder": 2,
+      "ballsFaced": 9,
+      "runs": 14,
+      "dismissed": true
+    },
+    {
+      "playerId": "B03",
+      "teamId": "B",
+      "battingOrder": 3,
+      "ballsFaced": 22,
+      "runs": 29,
+      "dismissed": true
+    },
+    {
+      "playerId": "B04",
+      "teamId": "B",
+      "battingOrder": 4,
+      "ballsFaced": 22,
+      "runs": 34,
+      "dismissed": false
+    },
+    {
+      "playerId": "B05",
+      "teamId": "B",
+      "battingOrder": 5,
+      "ballsFaced": 3,
+      "runs": 6,
+      "dismissed": true
+    },
+    {
+      "playerId": "B06",
+      "teamId": "B",
+      "battingOrder": 6,
+      "ballsFaced": 17,
+      "runs": 22,
+      "dismissed": false
+    }
+  ],
+  "bowlingSummary": [
+    {
+      "playerId": "B07",
+      "teamId": "B",
+      "bowlingOrder": 1,
+      "ballsBowled": 24,
+      "runsConceded": 36,
+      "wickets": 2
+    },
+    {
+      "playerId": "B08",
+      "teamId": "B",
+      "bowlingOrder": 2,
+      "ballsBowled": 24,
+      "runsConceded": 34,
+      "wickets": 2
+    },
+    {
+      "playerId": "B09",
+      "teamId": "B",
+      "bowlingOrder": 3,
+      "ballsBowled": 24,
+      "runsConceded": 43,
+      "wickets": 1
+    },
+    {
+      "playerId": "B10",
+      "teamId": "B",
+      "bowlingOrder": 4,
+      "ballsBowled": 24,
+      "runsConceded": 23,
+      "wickets": 2
+    },
+    {
+      "playerId": "B11",
+      "teamId": "B",
+      "bowlingOrder": 5,
+      "ballsBowled": 24,
+      "runsConceded": 33,
+      "wickets": 1
+    },
+    {
+      "playerId": "A07",
+      "teamId": "A",
+      "bowlingOrder": 1,
+      "ballsBowled": 24,
+      "runsConceded": 37,
+      "wickets": 1
+    },
+    {
+      "playerId": "A08",
+      "teamId": "A",
+      "bowlingOrder": 2,
+      "ballsBowled": 24,
+      "runsConceded": 31,
+      "wickets": 0
+    },
+    {
+      "playerId": "A09",
+      "teamId": "A",
+      "bowlingOrder": 3,
+      "ballsBowled": 24,
+      "runsConceded": 35,
+      "wickets": 1
+    },
+    {
+      "playerId": "A10",
+      "teamId": "A",
+      "bowlingOrder": 4,
+      "ballsBowled": 22,
+      "runsConceded": 34,
+      "wickets": 1
+    },
+    {
+      "playerId": "A11",
+      "teamId": "A",
+      "bowlingOrder": 5,
+      "ballsBowled": 18,
+      "runsConceded": 33,
+      "wickets": 1
+    }
+  ]
+}
