@@ -48,7 +48,7 @@ Example:
 
 Balanced Approach: 0.05
 Raw Skill Gap: 82 (Batter) - 75 (Bowler) = 7
-Skill Gap Ratio: 1 - (7 / 100) = 1.07
+Skill Gap Ratio: 1 - (7 / 100) = 0.93
 Therefore, Wicket Probability: 0.05 x 0.93 = 0.0465 (4.65%)
 
 In addition to this, the percentage is clamped between 1% and 50% to ensure probabilities are within a reasonable range.
