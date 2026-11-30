@@ -7,7 +7,7 @@ export type Approach = 'AGGRESSIVE' | 'BALANCED';
 export const RUN_VALUES: readonly Runs[] = [0, 1, 2, 3, 4, 6];
 
 /** Wicket chance per ball for an evenly matched batter and bowler. */
-export const WICKET_BASE: Record<Approach, number> = { AGGRESSIVE: 0.1, BALANCED: 0.05 };
+export const WICKET_BASE: Record<Approach, number> = { AGGRESSIVE: 0.07, BALANCED: 0.05 };
 export const MIN_WICKET_P = 0.01;
 export const MAX_WICKET_P = 0.5;
 

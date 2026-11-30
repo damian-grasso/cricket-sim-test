@@ -71,15 +71,20 @@ describe('scenario files', () => {
 
 describe('runValidation', () => {
   it('moves the rates in the expected direction', () => {
-    const [base, bat, bowl] = runValidation(
+    const [base, agg, bat, bowl] = runValidation(
       [
-        { name: 'Baseline', players: baseline },
-        { name: 'Bat', players: strongerBatting },
-        { name: 'Bowl', players: strongerBowling },
+        { name: 'Baseline', players: baseline, approach: 'BALANCED' },
+        { name: 'Aggressive', players: baseline, approach: 'AGGRESSIVE' },
+        { name: 'Bat', players: strongerBatting, approach: 'BALANCED' },
+        { name: 'Bowl', players: strongerBowling, approach: 'BALANCED' },
       ],
       1,
       1000,
     ).scenarios;
+    expect(agg.runsPerBall).toBeGreaterThan(base.runsPerBall);
+    expect(agg.boundariesPerBall).toBeGreaterThan(base.boundariesPerBall);
+    expect(agg.wicketsPerBall).toBeGreaterThan(base.wicketsPerBall);
+    expect(agg.approach).toBe('AGGRESSIVE');
     expect(bat.runsPerBall).toBeGreaterThan(base.runsPerBall);
     expect(bat.wicketsPerBall).toBeLessThan(base.wicketsPerBall);
     expect(bowl.runsPerBall).toBeLessThan(base.runsPerBall);

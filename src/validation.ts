@@ -1,8 +1,9 @@
-import type { Ball } from './models/Ball';
+import type { Approach, Ball } from './models/Ball';
 import type { Player } from './models/Player';
-import { simulateFirstInnings, type Approaches } from './simulation';
+import { simulateFirstInnings } from './simulation';
 
-export type Scenario = { name: string; players: Player[] };
+/** `approach` is Team A's batting approach. Only the first innings is simulated, so Team B's approach is never used. */
+export type Scenario = { name: string; players: Player[]; approach: Approach };
 
 export type InningsSummary = {
   innings: number;
@@ -17,11 +18,10 @@ export type InningsSummary = {
   wicketsPerBall: number;
 };
 
-export type ScenarioResult = { scenario: string } & InningsSummary;
+export type ScenarioResult = { scenario: string; approach: Approach } & InningsSummary;
 
 export type ValidationReport = {
   seeds: { from: number; to: number };
-  approaches: Approaches;
   scenarios: ScenarioResult[];
 };
 
@@ -61,16 +61,14 @@ export function runValidation(
   scenarios: Scenario[],
   seedFrom = 1,
   seedTo = 1000,
-  approaches: Approaches = { A: 'BALANCED', B: 'BALANCED' },
 ): ValidationReport {
   return {
     seeds: { from: seedFrom, to: seedTo },
-    approaches,
-    scenarios: scenarios.map(({ name, players }) => {
+    scenarios: scenarios.map(({ name, players, approach }) => {
       const innings: Ball[][] = [];
       for (let seed = seedFrom; seed <= seedTo; seed++) 
-        innings.push(simulateFirstInnings(players, seed, approaches).balls);
-      return { scenario: name, ...summariseInnings(innings) };
+        innings.push(simulateFirstInnings(players, seed, { A: approach, B: 'BALANCED' }).balls);
+      return { scenario: name, approach, ...summariseInnings(innings) };
     }),
   };
 }

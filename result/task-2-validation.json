@@ -3,13 +3,10 @@
     "from": 1,
     "to": 1000
   },
-  "approaches": {
-    "A": "BALANCED",
-    "B": "BALANCED"
-  },
   "scenarios": [
     {
-      "scenario": "Baseline",
+      "scenario": "Baseline (Balanced)",
+      "approach": "BALANCED",
       "innings": 1000,
       "legalBalls": 118025,
       "totalRuns": 164722,
@@ -22,7 +19,22 @@
       "wicketsPerBall": 0.049811480618513024
     },
     {
+      "scenario": "Baseline (Aggressive)",
+      "approach": "AGGRESSIVE",
+      "innings": 1000,
+      "legalBalls": 111478,
+      "totalRuns": 198136,
+      "totalWickets": 7865,
+      "totalBoundaries": 30473,
+      "meanRuns": 198.136,
+      "meanWickets": 7.865,
+      "runsPerBall": 1.7773551732180342,
+      "boundariesPerBall": 0.27335438382461114,
+      "wicketsPerBall": 0.07055203717325391
+    },
+    {
       "scenario": "Team A batting +10",
+      "approach": "BALANCED",
       "innings": 1000,
       "legalBalls": 119149,
       "totalRuns": 180703,
@@ -36,6 +48,7 @@
     },
     {
       "scenario": "Team B bowling +10",
+      "approach": "BALANCED",
       "innings": 1000,
       "legalBalls": 116694,
       "totalRuns": 148729,

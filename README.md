@@ -23,7 +23,7 @@ The probability of a wicket occurring is: Batting Approach Baseline \* Skill Gap
 
 1. Batting Approach Baseline
 
-We assume a baseline probability of a wicket being taken. Balanced is 5% (0.05), Aggressive is 10% (0.1).
+We assume a baseline probability of a wicket being taken. Balanced is 5% (0.05), Aggressive is 7% (0.07).
 
 2. Skill Gap Ratio
 
@@ -77,13 +77,14 @@ That "sensitivity" is distributed differently across each run result though.
 
 ## Method
 
-- Each scenario runs 1,000 independent first innings (Team A batting against Team B), using seeds 1–1,000. Every scenario uses the same seeds, so the only thing that changes between scenarios is the ratings.
-- Both teams use the Balanced approach.
+- Each scenario runs 1,000 independent first innings (Team A batting against Team B), using seeds 1–1,000. Every scenario uses the same seeds, so the only things that change between scenarios are the ratings and Team A's approach.
+- The approach is Team A's batting approach. Only the first innings is simulated, so Team B's approach is never used.
 - The first innings uses the random number generator first. A first innings with a given seed is therefore identical to Team A's innings in a full match with that seed.
 - Scenarios:
-  - Baseline: `player_data.csv`
-  - Team A batting +10: `player_data_stronger_batting_team_a.csv`. All Team A batting ratings are +10.
-  - Team B bowling +10: `player_data_stronger_bowling_team_b.csv`. Team B's five bowlers are +10 bowling. Only they bowl in the first innings.
+  - Baseline (Balanced): `player_data.csv`, Balanced.
+  - Baseline (Aggressive): `player_data.csv`, Aggressive.
+  - Team A batting +10: `player_data_stronger_batting_team_a.csv`, Balanced. All Team A batting ratings are +10.
+  - Team B bowling +10: `player_data_stronger_bowling_team_b.csv`, Balanced. Team B's five bowlers are +10 bowling. Only they bowl in the first innings.
 - Modified ratings are capped at 100. No rating gets above 94, so the cap never applies here. A test checks that each file equals `min(100, baseline + 10)` for the modified group, with every other rating unchanged.
 - Mean runs and mean wickets are per innings. Per-ball rates are pooled totals across all 1,000 innings divided by the total number of legal balls. They are not an average of each innings' rate.
 - The simulation does not model extras (wides and no-balls), so every ball is a legal ball.
@@ -102,7 +103,7 @@ A key driver influencing this is the skill gap ratio which create more favourabl
 
 - Skill Gap Ratio: I determined an effective way to influence the results of wickets and runs was a skill gap ratio i.e. the skill difference between the batter and bowler. A better batter could defend against wickets better and score more runs, while a worse batter had the opposite effect. They were one factor in the probabilities.
 
-- Batting Intent (Wickets): In the case of wickets, I assumed a baseline of 5% chance of a wicket for Balanced and 10% for aggressive. A batsman was more likely to get out while playing aggressively than more balanced / conservative.
+- Batting Intent (Wickets): In the case of wickets, I assumed a baseline of 5% chance of a wicket for Balanced and 7% for aggressive. I first used 10%, but validation showed Aggressive was all out in about 82% of innings and scored fewer runs than Balanced, which isn't realistic, so I lowered it. A batsman was more likely to get out while playing aggressively than more balanced / conservative.
 
 - Batting Intent (Runs): In the case of runs, I assumed baseline probabilities for each run result based on batting intent. An aggressive approach will skew towards more boundaries and less dot balls compared to balanced.
 

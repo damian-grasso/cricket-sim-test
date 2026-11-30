@@ -8,10 +8,11 @@ import baselineCsv from '../player_data.csv?raw';
 import strongerBattingCsv from '../player_data_stronger_batting_team_a.csv?raw';
 import strongerBowlingCsv from '../player_data_stronger_bowling_team_b.csv?raw';
 
-const VALIDATION_SCENARIOS: [string, string][] = [
-  ['Baseline', baselineCsv],
-  ['Team A batting +10', strongerBattingCsv],
-  ['Team B bowling +10', strongerBowlingCsv],
+const VALIDATION_SCENARIOS: [string, string, Approach][] = [
+  ['Baseline (Balanced)', baselineCsv, 'BALANCED'],
+  ['Baseline (Aggressive)', baselineCsv, 'AGGRESSIVE'],
+  ['Team A batting +10', strongerBattingCsv, 'BALANCED'],
+  ['Team B bowling +10', strongerBowlingCsv, 'BALANCED'],
 ];
 
 type ReportId = 'balls' | 'batting' | 'bowling';
@@ -50,6 +51,16 @@ function Table({ headers, rows, highlight }: { headers: string[]; rows: (string 
   );
 }
 
+function downloadJson(data: unknown, filename: string) {
+  const json = JSON.stringify(data, null, 2);
+  const url = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
 export default function App() {
   const [players, setPlayers] = useState<Player[] | null>(null);
   const [seed, setSeed] = useState(42);
@@ -60,7 +71,7 @@ export default function App() {
   const [validation, setValidation] = useState<ValidationReport | null>(null);
 
   function onValidate() {
-    setValidation(runValidation(VALIDATION_SCENARIOS.map(([name, csv]) => ({ name, players: parsePlayersCsv(csv) }))));
+    setValidation(runValidation(VALIDATION_SCENARIOS.map(([name, csv, approach]) => ({ name, players: parsePlayersCsv(csv), approach }))));
   }
 
   async function onFile(file: File | undefined) {
@@ -87,13 +98,12 @@ export default function App() {
 
   function onDownload() {
     if (!players || !result) return;
-    const json = JSON.stringify(matchReport(players, result), null, 2);
-    const url = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `match-seed-${result.seed}.json`;
-    a.click();
-    URL.revokeObjectURL(url);
+    downloadJson(matchReport(players, result), `match-seed-${result.seed}.json`);
+  }
+
+  function onDownloadValidation() {
+    if (!validation) return;
+    downloadJson(validation, 'task-2-validation.json');
   }
 
   const names = new Map(players?.map((p) => [p.playerId, p.name]));
@@ -188,18 +198,22 @@ export default function App() {
 
       <h2 style={{ marginTop: 32 }}>Validation (Task 2)</h2>
       <p>
-        1,000 first innings (Team A batting vs Team B, both Balanced) per scenario, seeds 1–1,000. Per-ball rates are pooled
-        across all innings.
+        1,000 first innings (Team A batting vs Team B) per scenario, seeds 1–1,000. The approach is Team A's batting
+        approach. Per-ball rates are pooled across all innings.
       </p>
       <button onClick={onValidate} style={{ cursor: 'pointer' }}>
         Run validation
+      </button>{' '}
+      <button onClick={onDownloadValidation} disabled={!validation} style={{ cursor: 'pointer' }}>
+        Download JSON
       </button>
       {validation && (
         <div style={{ marginTop: 12 }}>
           <Table
-            headers={['Scenario', 'Mean runs', 'Mean wickets', 'Runs/ball', 'Boundaries/ball', 'Wickets/ball']}
+            headers={['Scenario', 'Approach', 'Mean runs', 'Mean wickets', 'Runs/ball', 'Boundaries/ball', 'Wickets/ball']}
             rows={validation.scenarios.map((s) => [
               s.scenario,
+              s.approach === 'AGGRESSIVE' ? 'Aggressive' : 'Balanced',
               s.meanRuns.toFixed(2),
               s.meanWickets.toFixed(2),
               s.runsPerBall.toFixed(4),
