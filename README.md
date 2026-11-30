@@ -11,7 +11,7 @@ ChatGPT (helped with comprehension of the document)
 
 In the directory, run the "npm install" command to get all the npm packages.
 
-To start the web application, run the "npm run dev" command in the directory and go to localhost:5173. To run the tests, run the "npm test" command in the directory. The app requires Node.js 18+ (tested on Node 20).
+To start the web application, run the "npm run dev" command in the directory and go to the localhost URL specified. To run the tests, run the "npm test" command in the directory. The app requires Node.js 18+ (tested on Node 20).
 
 To reproduce the sample match: run the app, upload player_data.csv to the UI, keep seed 42 and both teams Balanced, click Simulate, then Download JSON.
 
