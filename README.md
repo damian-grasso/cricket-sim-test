@@ -132,6 +132,15 @@ Per-ball rates are pooled totals across all 1,000 innings divided by the total n
 
 The simulation does not model extras (wides and no-balls), so every ball is a legal ball.
 
+## Validation Results
+
+| Scenario              | Approach   | Mean runs | Mean wickets | Runs/ball | Boundaries/ball | Wickets/ball |
+| --------------------- | ---------- | --------: | -----------: | --------: | --------------: | -----------: |
+| Baseline (Balanced)   | Balanced   |    164.72 |         5.88 |    1.3957 |          0.1742 |       0.0498 |
+| Baseline (Aggressive) | Aggressive |    198.14 |         7.87 |    1.7774 |          0.2734 |       0.0706 |
+| Team A batting +10    | Balanced   |    180.70 |         5.20 |    1.5166 |          0.1945 |       0.0436 |
+| Team B bowling +10    | Balanced   |    148.73 |         6.50 |    1.2745 |          0.1539 |       0.0557 |
+
 ## Interpretation of Results
 
 When we see the batting ratings go up in the model compared to baseline, we see more runs are scored and less wickets are taken on average. This is also evident in more runs per ball, more boundaries per ball and less wickets per ball.
