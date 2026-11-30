@@ -68,7 +68,8 @@ export function runValidation(
     approaches,
     scenarios: scenarios.map(({ name, players }) => {
       const innings: Ball[][] = [];
-      for (let seed = seedFrom; seed <= seedTo; seed++) innings.push(simulateFirstInnings(players, seed, approaches).balls);
+      for (let seed = seedFrom; seed <= seedTo; seed++) 
+        innings.push(simulateFirstInnings(players, seed, approaches).balls);
       return { scenario: name, ...summariseInnings(innings) };
     }),
   };

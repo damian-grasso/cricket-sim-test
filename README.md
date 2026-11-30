@@ -88,20 +88,15 @@ That "sensitivity" is distributed differently across each run result though.
 - Mean runs and mean wickets are per innings. Per-ball rates are pooled totals across all 1,000 innings divided by the total number of legal balls. They are not an average of each innings' rate.
 - The simulation does not model extras (wides and no-balls), so every ball is a legal ball.
 
-## Results
+## Do the results make sense?
 
-| Scenario           | Mean runs | Mean wickets | Runs / ball | Boundaries / ball | Wickets / ball |
-| ------------------ | --------- | ------------ | ----------- | ----------------- | -------------- |
-| Baseline           | 164.72    | 5.88         | 1.3957      | 0.1742            | 0.0498         |
-| Team A batting +10 | 180.70    | 5.20         | 1.5166      | 0.1945            | 0.0436         |
-| Team B bowling +10 | 148.73    | 6.50         | 1.2745      | 0.1539            | 0.0557         |
+Yes.
 
-## Interpretation
+When we see the batting ratings go up in the model compared to baseline, we see more runs are scored and less wickets are taken on average. This is also evident in more runs per ball, more boundaries per ball and less wickets per ball.
 
-- Stronger batting raises runs per ball by about 9% and boundaries per ball by about 12%, and lowers wickets per ball by about 12%.
-- Stronger bowling has an effect of similar size in the opposite direction.
-- The two effects are roughly symmetric because the model only depends on the skill gap (batting minus bowling). Moving either side by 10 points shifts the gap by the same amount.
-- The baseline wicket rate (0.0498) is close to the 5% Balanced baseline, because the batting and bowling ratings in the baseline data are fairly evenly matched on average.
+When we see the bowling results go up in the model compared to baseline, we see the inverse - less runs scored and more wickets taken on average. This also shows less runs per ball, less boundaries per ball and more wickets per ball.
+
+A key driver influencing this is the skill gap ratio which create more favourable outcomes for a batter or bowler based on their skill gap (although there are other factors such as batting intent, which affect the probabilities of wickets or run results).
 
 # Key Design Decisions
 
