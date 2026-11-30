@@ -178,6 +178,8 @@ When we see the bowling results go up in the model compared to baseline, we see 
 
 A key driver influencing this is the skill gap ratio which create more favourable outcomes for a batter or bowler based on their skill gap (although there are other factors such as batting intent).
 
+Aggressive batting scores faster and loses more wickets, which is the expected risk-for-reward trade. The baseline (about 165/6) is a realistic T20 first-innings score. Aggressive's 198 is on the high side but plausible for a strong batting side.
+
 # Limitations
 
 - Player attributes are simplified. I'm assuming batting skills and bowling skills are equal (e.g. batting skill 50 and bowling skill 50 are equally matched opponents)
@@ -187,6 +189,10 @@ A key driver influencing this is the skill gap ratio which create more favourabl
 - Probability baselines for runs and wickets are assumed rather than calibrated against real cricket data
 
 - Batting intent is fixed throughout an innings, whereas a coach/captain may decide to change it based on changes within the game
+
+- Each ball is independent (no momentum, "set batter" or pressure effect).
+
+- Validation reports averages only, not how much results vary between innings.
 
 # Trade-offs
 
