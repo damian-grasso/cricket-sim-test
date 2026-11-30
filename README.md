@@ -107,6 +107,35 @@ Compared with the starting probabilities, the stronger batter is less likely to 
 
 - Adding a UI: Although it's not required, a UI made it easier for me test the simulation. Although the automated tests matter, it made it easy for me to get a rough idea if my logic was working.
 
+# Tests Run
+
+### simulation.test.ts — whole matches, the probability model and reports
+
+1. **Same seed, same match:** Simulating seed 42 twice gives an identical match, ball for ball. A different seed gives a different match.
+2. **Every match is valid:** Across 200 simulated matches, every match has a result, no innings goes over 120 balls (20 overs), no team loses more than 10 wickets, and a wicket ball never scores runs.
+3. **The run picker matches its odds:** Picking a run result 60,000 times, each outcome (0, 1, 2, 3, 4, 6) appears within 2% of the chance the formula gives it.
+4. **Aggressive is riskier but scores bigger:** For the same batter and bowler, Aggressive has a higher wicket chance and a higher share of 4s and 6s than Balanced.
+5. **Better batters do better:** A strong batter (90) gets out less, scores fewer dot balls and hits more 4s than a weak batter (40) against the same bowler.
+6. **The wicket chance stays within limits:** Even with extreme ratings, the wicket chance never falls below 1% or rises above 50%.
+7. **Scorecards add up:** Across 50 matches, the batting and bowling scorecards always add up to each team's total runs, wickets and balls, and players are listed in the correct order.
+8. **The match report exports correctly:** The match report includes the seed, result and every ball, and is unchanged after being saved to JSON and read back.
+
+### game.test.ts — innings endings and match results (hand-picked balls, no randomness)
+
+9. **An innings ends after 20 overs:** After 119 balls the team is still batting. After the 120th, Team B starts its innings at over 1, ball 1.
+10. **Edge case, all out:** After 9 wickets the team is still batting. The 10th wicket ends the innings immediately and Team B's openers come in.
+11. **The chase stops at the target:** Team A scores 20. When Team B reaches 20 the scores are level and the match continues. When Team B reaches 21, Team B wins on that ball.
+12. **Team A can win:** Team A scores 20 and Team B is all out for 0, so Team A wins.
+13. **No ball after the winning run:** Across 500 simulated matches, whenever Team B wins, it hadn't passed the target before the final ball, so the match always stops on the winning ball.
+
+### validation.test.ts — the Task 2 batch
+
+14. **The first innings stops correctly:** Across 200 runs, only Team A bats, and the innings ends at either 120 balls or 10 wickets.
+15. **The first innings matches a full match:** For the same seed, the first innings on its own is identical to Team A's innings in a full match.
+16. **Averages and rates are calculated correctly:** On a small hand-worked example, mean runs and wickets are per innings, and per-ball rates are pooled (total ÷ total balls), not an average of each innings' rate.
+17. **The +10 player files are correct:** The stronger-batting and stronger-bowling files are the baseline plus 10 (capped at 100) for the changed players only. Everyone else is unchanged.
+18. **The 1,000-innings results move the right way:** Aggressive scores faster and loses more wickets per ball than Balanced. Stronger batting scores faster with fewer wickets. Stronger bowling does the opposite.
+
 # Task 2: Validating the simulation
 
 ## How to run the application
@@ -161,7 +190,9 @@ A key driver influencing this is the skill gap ratio which create more favourabl
 
 # Trade-offs
 
-- The key trade off was the time to complete the application. Given I had limited time for exploration, I tried to get about 60% of task 1 done in a single Planning prompt. I'm essentially trying to get the "big stuff" right first, then implementing bigger features after that.
+- I spent a significant portion of my time upfront understanding the requirements and determining the architecture. Given the time constraint, I prioritised delivering a functional simulation and validating its behaviour. While I implemented automated tests, I would spend more time expanding test coverage if given additional time. Task 2 provided high-level evidence that the simulation behaved as intended across different scenarios, supplemented by code review and manual investigation of the UI output.
+
+- Given I had limited time for exploration, I tried to get about 60% of task 1 done in a single Planning prompt. I'm essentially trying to get the "big stuff" right first, then implementing bigger features after that.
 
 - I realised that part one fed into part 2, so I spent more time on that part. If I can get the business logic for the cricket sim right, then task 2 becomes much easier to complete because you can reuse similar business logic.
 
