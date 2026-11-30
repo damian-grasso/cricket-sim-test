@@ -3,6 +3,16 @@ import { parsePlayersCsv, type Player } from './models/Player';
 import type { Approach } from './models/Ball';
 import { battingSummary, bowlingSummary, matchReport } from './reports';
 import { simulateGame, type Approaches, type SimulationResult } from './simulation';
+import { runValidation, type ValidationReport } from './validation';
+import baselineCsv from '../player_data.csv?raw';
+import strongerBattingCsv from '../player_data_stronger_batting_team_a.csv?raw';
+import strongerBowlingCsv from '../player_data_stronger_bowling_team_b.csv?raw';
+
+const VALIDATION_SCENARIOS: [string, string][] = [
+  ['Baseline', baselineCsv],
+  ['Team A batting +10', strongerBattingCsv],
+  ['Team B bowling +10', strongerBowlingCsv],
+];
 
 type ReportId = 'balls' | 'batting' | 'bowling';
 const REPORTS: [ReportId, string][] = [
@@ -47,6 +57,11 @@ export default function App() {
   const [result, setResult] = useState<SimulationResult | null>(null);
   const [report, setReport] = useState<ReportId>('balls');
   const [error, setError] = useState<string | null>(null);
+  const [validation, setValidation] = useState<ValidationReport | null>(null);
+
+  function onValidate() {
+    setValidation(runValidation(VALIDATION_SCENARIOS.map(([name, csv]) => ({ name, players: parsePlayersCsv(csv) }))));
+  }
 
   async function onFile(file: File | undefined) {
     setResult(null);
@@ -169,6 +184,30 @@ export default function App() {
             />
           )}
         </>
+      )}
+
+      <h2 style={{ marginTop: 32 }}>Validation (Task 2)</h2>
+      <p>
+        1,000 first innings (Team A batting vs Team B, both Balanced) per scenario, seeds 1–1,000. Per-ball rates are pooled
+        across all innings.
+      </p>
+      <button onClick={onValidate} style={{ cursor: 'pointer' }}>
+        Run validation
+      </button>
+      {validation && (
+        <div style={{ marginTop: 12 }}>
+          <Table
+            headers={['Scenario', 'Mean runs', 'Mean wickets', 'Runs/ball', 'Boundaries/ball', 'Wickets/ball']}
+            rows={validation.scenarios.map((s) => [
+              s.scenario,
+              s.meanRuns.toFixed(2),
+              s.meanWickets.toFixed(2),
+              s.runsPerBall.toFixed(4),
+              s.boundariesPerBall.toFixed(4),
+              s.wicketsPerBall.toFixed(4),
+            ])}
+          />
+        </div>
       )}
     </main>
   );

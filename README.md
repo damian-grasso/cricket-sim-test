@@ -68,6 +68,41 @@ That "sensitivity" is distributed differently across each run result though.
 
 [To DO: Explain sensitivity better.]
 
+# Task 2: Validating the simulation
+
+## How to run
+
+- CLI: `npm run validate` prints the results table and writes [result/task-2-validation.json](result/task-2-validation.json).
+- UI: click "Run validation" at the bottom of the page. It uses the same code and CSV files as the CLI.
+
+## Method
+
+- Each scenario runs 1,000 independent first innings (Team A batting against Team B), using seeds 1–1,000. Every scenario uses the same seeds, so the only thing that changes between scenarios is the ratings.
+- Both teams use the Balanced approach.
+- The first innings uses the random number generator first. A first innings with a given seed is therefore identical to Team A's innings in a full match with that seed.
+- Scenarios:
+  - Baseline: `player_data.csv`
+  - Team A batting +10: `player_data_stronger_batting_team_a.csv`. All Team A batting ratings are +10.
+  - Team B bowling +10: `player_data_stronger_bowling_team_b.csv`. Team B's five bowlers are +10 bowling. Only they bowl in the first innings.
+- Modified ratings are capped at 100. No rating gets above 94, so the cap never applies here. A test checks that each file equals `min(100, baseline + 10)` for the modified group, with every other rating unchanged.
+- Mean runs and mean wickets are per innings. Per-ball rates are pooled totals across all 1,000 innings divided by the total number of legal balls. They are not an average of each innings' rate.
+- The simulation does not model extras (wides and no-balls), so every ball is a legal ball.
+
+## Results
+
+| Scenario           | Mean runs | Mean wickets | Runs / ball | Boundaries / ball | Wickets / ball |
+| ------------------ | --------- | ------------ | ----------- | ----------------- | -------------- |
+| Baseline           | 164.72    | 5.88         | 1.3957      | 0.1742            | 0.0498         |
+| Team A batting +10 | 180.70    | 5.20         | 1.5166      | 0.1945            | 0.0436         |
+| Team B bowling +10 | 148.73    | 6.50         | 1.2745      | 0.1539            | 0.0557         |
+
+## Interpretation
+
+- Stronger batting raises runs per ball by about 9% and boundaries per ball by about 12%, and lowers wickets per ball by about 12%.
+- Stronger bowling has an effect of similar size in the opposite direction.
+- The two effects are roughly symmetric because the model only depends on the skill gap (batting minus bowling). Moving either side by 10 points shifts the gap by the same amount.
+- The baseline wicket rate (0.0498) is close to the 5% Balanced baseline, because the batting and bowling ratings in the baseline data are fairly evenly matched on average.
+
 # Key Design Decisions
 
 - Skill Gap Ratio: I determined an effective way to influence the results of wickets and runs was a skill gap ratio i.e. the skill difference between the batter and bowler. A better batter could defend against wickets better and score more runs, while a worse batter had the opposite effect. They were one factor in the probabilities.

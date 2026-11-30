@@ -1,0 +1,51 @@
+{
+  "seeds": {
+    "from": 1,
+    "to": 1000
+  },
+  "approaches": {
+    "A": "BALANCED",
+    "B": "BALANCED"
+  },
+  "scenarios": [
+    {
+      "scenario": "Baseline",
+      "innings": 1000,
+      "legalBalls": 118025,
+      "totalRuns": 164722,
+      "totalWickets": 5879,
+      "totalBoundaries": 20560,
+      "meanRuns": 164.722,
+      "meanWickets": 5.879,
+      "runsPerBall": 1.3956534632493116,
+      "boundariesPerBall": 0.17420038127515358,
+      "wicketsPerBall": 0.049811480618513024
+    },
+    {
+      "scenario": "Team A batting +10",
+      "innings": 1000,
+      "legalBalls": 119149,
+      "totalRuns": 180703,
+      "totalWickets": 5200,
+      "totalBoundaries": 23173,
+      "meanRuns": 180.703,
+      "meanWickets": 5.2,
+      "runsPerBall": 1.5166136518141151,
+      "boundariesPerBall": 0.1944875743816566,
+      "wicketsPerBall": 0.043642833762767626
+    },
+    {
+      "scenario": "Team B bowling +10",
+      "innings": 1000,
+      "legalBalls": 116694,
+      "totalRuns": 148729,
+      "totalWickets": 6499,
+      "totalBoundaries": 17957,
+      "meanRuns": 148.729,
+      "meanWickets": 6.499,
+      "runsPerBall": 1.2745213978439338,
+      "boundariesPerBall": 0.15388109071588943,
+      "wicketsPerBall": 0.05569266628961215
+    }
+  ]
+}

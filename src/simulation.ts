@@ -22,18 +22,28 @@ export type Approaches = { A: Approach; B: Approach };
 /** Includes the inputs, so a result can be reproduced from its seed and approaches. */
 export type SimulationResult = { seed: number; approaches: Approaches; game: Game; balls: Ball[] };
 
-export function simulateGame(
-  players: Player[],
-  seed: number,
-  approaches: Approaches = { A: 'BALANCED', B: 'BALANCED' },
-): SimulationResult {
+const DEFAULT_APPROACHES: Approaches = { A: 'BALANCED', B: 'BALANCED' };
+
+export function simulateGame(players: Player[], seed: number, approaches: Approaches = DEFAULT_APPROACHES): SimulationResult {
+  return simulate(players, seed, approaches, false);
+}
+
+/**
+ * Only Team A's innings (stops at all out or 20 overs). The first innings uses the RNG first, so the balls are
+ * identical to Team A's innings in simulateGame with the same seed.
+ */
+export function simulateFirstInnings(players: Player[], seed: number, approaches: Approaches = DEFAULT_APPROACHES): SimulationResult {
+  return simulate(players, seed, approaches, true);
+}
+
+function simulate(players: Player[], seed: number, approaches: Approaches, firstInningsOnly: boolean): SimulationResult {
   const rng = createRng(seed);
   const teams = { A: createTeam(players, 'A', approaches.A), B: createTeam(players, 'B', approaches.B) };
   const byId = new Map(players.map((p) => [p.playerId, p]));
   const game = createGame(teams);
   const balls: Ball[] = [];
 
-  while (!game.outcome && balls.length < MAX_BALLS) {
+  while (!game.outcome && balls.length < MAX_BALLS && !(firstInningsOnly && game.innings === 'B')) {
     const battingTeam = teams[game.innings];
     const bowlingTeam = game.innings === 'A' ? teams.B : teams.A;
     const bowler = bowlerForOver(bowlingTeam, game.overNumber);

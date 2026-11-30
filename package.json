@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "test": "vitest run"
+    "test": "vitest run",
+    "validate": "vite-node scripts/validate.ts"
   },
   "dependencies": {
     "react": "^18.3.1",
